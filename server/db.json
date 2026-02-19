@@ -1,0 +1,56 @@
+{
+  "products": [
+    { "id": 1, "name": "Яблоко", "price": 100, "category": "food" },
+    { "id": 2, "name": "Банан", "price": 80, "category": "food" },
+    { "id": 3, "name": "Апельсин", "price": 120, "category": "food" },
+    { "id": 4, "name": "Груша", "price": 110, "category": "food" },
+    { "id": 5, "name": "Хлеб", "price": 60, "category": "food" },
+    { "id": 6, "name": "Молоко", "price": 90, "category": "food" },
+    { "id": 7, "name": "Йогурт", "price": 70, "category": "food" },
+    { "id": 8, "name": "Сыр", "price": 200, "category": "food" },
+    { "id": 9, "name": "Курица", "price": 250, "category": "food" },
+    { "id": 10, "name": "Рыба", "price": 300, "category": "food" },
+    { "id": 11, "name": "Яйца", "price": 120, "category": "food" },
+    { "id": 12, "name": "Картофель", "price": 50, "category": "food" },
+    { "id": 13, "name": "Морковь", "price": 40, "category": "food" },
+    { "id": 14, "name": "Помидоры", "price": 90, "category": "food" },
+    { "id": 15, "name": "Огурцы", "price": 70, "category": "food" },
+    { "id": 16, "name": "Салат", "price": 60, "category": "food" },
+    { "id": 17, "name": "Гречка", "price": 80, "category": "food" },
+    { "id": 18, "name": "Рис", "price": 90, "category": "food" },
+    { "id": 19, "name": "Макароны", "price": 75, "category": "food" },
+    { "id": 20, "name": "Мёд", "price": 250, "category": "food" },
+
+    { "id": 21, "name": "Футболка", "price": 1500, "category": "clothes" },
+    { "id": 22, "name": "Джинсы", "price": 3500, "category": "clothes" },
+    { "id": 23, "name": "Куртка", "price": 7500, "category": "clothes" },
+    { "id": 24, "name": "Кроссовки", "price": 6200, "category": "clothes" },
+    { "id": 25, "name": "Шапка", "price": 900, "category": "clothes" },
+    { "id": 26, "name": "Носки", "price": 300, "category": "clothes" },
+    { "id": 27, "name": "Перчатки", "price": 800, "category": "clothes" },
+    { "id": 28, "name": "Платье", "price": 4000, "category": "clothes" },
+    { "id": 29, "name": "Свитер", "price": 2500, "category": "clothes" },
+    { "id": 30, "name": "Брюки", "price": 3200, "category": "clothes" },
+
+    { "id": 31, "name": "Ноутбук", "price": 80000, "category": "electronics" },
+    { "id": 32, "name": "Смартфон", "price": 60000, "category": "electronics" },
+    { "id": 33, "name": "Наушники", "price": 5000, "category": "electronics" },
+    {
+      "id": 34,
+      "name": "Клавиатура",
+      "price": 4500,
+      "category": "electronics"
+    },
+    { "id": 35, "name": "Монитор", "price": 22000, "category": "electronics" },
+    { "id": 36, "name": "Мышь", "price": 2500, "category": "electronics" },
+    {
+      "id": 37,
+      "name": "Телевизор",
+      "price": 40000,
+      "category": "electronics"
+    },
+    { "id": 38, "name": "Проектор", "price": 55000, "category": "electronics" },
+    { "id": 39, "name": "Колонки", "price": 6000, "category": "electronics" },
+    { "id": 40, "name": "Веб-камера", "price": 3500, "category": "electronics" }
+  ]
+}

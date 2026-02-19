@@ -1,0 +1,18 @@
+export interface FilterSliceState {
+  searchValue: string;
+  categoryId: number;
+  currentPage: number;
+  sort: Sort;
+}
+
+export enum SortPropertyEnum {
+  TITLE_DESC = 'name',
+  TITLE_ASC = '-name',
+  PRICE_DESC = 'price',
+  PRICE_ASC = '-price',
+}
+
+export type Sort = {
+  name: string;
+  sortProperty: SortPropertyEnum;
+};
